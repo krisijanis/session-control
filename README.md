@@ -25,6 +25,7 @@ Free · Claude Code and Codex · Apple silicon (M1 or newer) · macOS 14.4 or ne
 - **Every move they make.** The files, the commands, and the same file again.
 - **One word in the menu bar.** "Editing", "Running", "Needs you". A full status meeting in nine letters or fewer.
 - **A Dock icon with a pulse.** It beats while an agent works and rests when none do. If it never rests, check your bill.
+- **An orb you can click.** It supercharges your running agents for 8 seconds. They don't work any faster, but they look great.
 - **Subagents too.** Your agents have agents now. Congratulations on the promotion.
 - **Tokens counted.** Not judged.
 
