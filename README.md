@@ -24,6 +24,7 @@ Free · Claude Code and Codex · Apple silicon (M1 or newer) · macOS 14.4 or ne
 - **Every session in one window.** Running, idle, closed, or waiting for you while you make coffee.
 - **Every move they make.** The files, the commands, and the same file again.
 - **One word in the menu bar.** "Editing", "Running", "Needs you". A full status meeting in nine letters or fewer.
+- **A Dock icon with a pulse.** It beats while an agent works and rests when none do. If it never rests, check your bill.
 - **Subagents too.** Your agents have agents now. Congratulations on the promotion.
 - **Tokens counted.** Not judged.
 
